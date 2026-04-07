@@ -1,0 +1,6 @@
+### GET request to for getting all the patients
+GET http://localhost:8080/api/patients
+
+
+
+###

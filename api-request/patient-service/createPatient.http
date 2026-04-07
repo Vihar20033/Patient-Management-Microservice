@@ -1,0 +1,13 @@
+### POST request to create a new patient
+POST http://localhost:8080/api/patients
+Content-Type: application/json
+
+{
+    "name": " Bill with billing account",
+    "email": "kafka@example.com",
+    "address": "123 Main Street",
+    "dateOfBirth": "2023-04-18",
+    "registeredDate": "2024-11-28"
+}
+
+###

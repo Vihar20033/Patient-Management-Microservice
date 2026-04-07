@@ -1,0 +1,4 @@
+### DELETE request to remove patient
+DELETE http://localhost:8080/api/patients/{id}
+
+###

@@ -1,0 +1,4 @@
+### PUT request to update patient
+PUT http://localhost:8080/api/{id}
+
+###

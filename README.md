@@ -69,7 +69,7 @@ mvn spring-boot:run
 ## 🔌 API Testing
 
 Each service provides built-in API documentation and test samples:
-- **Swagger UI**: Access via `http://localhost:<port>/swagger-ui/index.html` (port 8081 for patient-service).
+- **Swagger UI**: Access via `http://localhost:8080/swagger-ui/index.html`.
 - **HTTP Client**: Sample requests are provided in the `/api-request/` folder for IntelliJ or VS Code HTTP clients.
 
 ---
@@ -78,9 +78,9 @@ Each service provides built-in API documentation and test samples:
 
 ```text
 Patient-management/
-├── patient-service/       # Patient lifecycle, appointments & Kafka producer
-├── billing-service/       # gRPC server for financial operations
-├── analytics-service/     # Kafka consumer for event tracking
+├── patient-service/       # Port 8080 (REST), produced Kafka events
+├── billing-service/       # Port 4001 (REST), Port 9001 (gRPC)
+├── analytics-service/     # Consumes Kafka events
 ├── grpc-requests/         # Proto definitions & gRPC test captures
 └── api-request/           # Raw .http files for manual testing
 ```
